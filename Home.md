@@ -3,4 +3,4 @@
 ## todo:
 * hermit font
 * termite terminal
-
+* window shadows
